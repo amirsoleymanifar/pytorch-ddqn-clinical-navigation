@@ -1,0 +1,30 @@
+{
+  "seed": 42,
+  "env": {
+    "cost_weight": 0.35,
+    "reward_correct": 2.5,
+    "reward_wrong": -4.0,
+    "reward_abstain_ambiguous": 2.0,
+    "reward_abstain_clear": -0.6,
+    "ambiguous_case_prob": 0.25,
+    "hard_case_prob": 0.35
+  },
+  "agent": {
+    "hidden_dim": 128,
+    "learning_rate": 0.001,
+    "gamma": 0.98,
+    "batch_size": 64,
+    "buffer_capacity": 20000,
+    "tau": 0.01,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.03,
+    "epsilon_decay_episodes": 1600,
+    "grad_clip_norm": 5.0
+  },
+  "training": {
+    "episodes": 2400,
+    "warmup_steps": 300,
+    "eval_cases": 500,
+    "log_interval": 300
+  }
+}
